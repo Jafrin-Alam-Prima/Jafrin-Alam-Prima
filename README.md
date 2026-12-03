@@ -1,56 +1,105 @@
-<p align="center">
-  <img src="https://github.com/Jafrin-Alam-Prima/Jafrin-Alam-Prima/blob/main/WhatsApp Image 2025-05-01 at 01.09.18_006c54ea.jpg" alt="Profile Background" width="100%" />
-</p>
-<h1>Hi 👋, I'm Jafrin Alam Prima</h1>
-<p>
-👩‍💻 Trainee Data Analyst @ Save the Children International<br>
-🎓 Software Engineering Graduate (Major in Data Science)<br>
-🤖 Aspiring AI & Data Scientist
+<img align="right" width="300" src="assets/illustration.jpg" alt="Illustration of Jafrin writing notes next to a laptop" />
 
-  I’m passionate about applying AI, data analytics, and machine learning to build intelligent, impactful, and socially responsible solutions. My journey started with competitive programming, strengthened my analytical thinking, and evolved into building AI systems and data-driven applications.
+# Hi, I'm Jafrin Alam Prima 👋
 
-💻 **Current Skills & Tools:**
+**AI Analyst · Forward-deployed AI · AI for social good**
 
-* **Programming & AI:** Python, FastAPI, Langchain, Streamlit
-* **Data & Visualization:** Power BI, Power Apps
-* **AI & ML:** NLP, Generative AI, MLOps, Deep Learning
+I'm an **AI Analyst at Anwar Group of Industries**, where I work as a **forward-deployed AI engineer**: I sit with business teams, learn how their work actually runs, and turn it into AI, data and automation tools they use in their daily work. Before that I was on the **Data Science Team at Save the Children International**, building dashboards, data models and an AI assistant for humanitarian programmes.
 
-🌱 **Currently Learning & Exploring:**
+I care most about **AI for social good**: technology that helps patients find blood, helps children learn, and helps NGOs decide with better data.
 
-* Building AI applications with Langchain & Huggingface
-* Advanced data analytics & applied AI solutions
-* AI for social good and impactful solutions
+🎓 Next: a **Master's / PhD in AI and Data Science**. I'm open to research collaborations and to supervisors working on applied AI for social impact.
 
-✨ **Open to:** Research collaboration, AI projects, and learning opportunities 🚀</p>
-<h2>🚀 Languages and Tools I Use</h2>
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="42" height="42" /></a>
-<a target="_blank" href="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" style="display: inline-block;"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="42" height="42" /></a>
-<a target="_blank" href="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" style="display: inline-block;"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" /></a></p>
-<h2>⚡️ Where to find me</h2>
-<p><a target="_blank" href="https://www.linkedin.com/in/jafrin_alam_prima" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a>
-<a target="_blank" href="https://www.facebook.com/ja.prima07" style="display: inline-block;"><img src="https://img.shields.io/badge/facebook-logo?style=for-the-badge&logo=facebook&logoColor=white&color=%230866ff" alt="facebook" /></a>
-<a target="_blank" href="https://www.instagram.com/jafrin_alam_prima" style="display: inline-block;"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram" /></a>
-<a target="_blank" href="https://www.youtube.com/@JafrinAlamPrima-rt9ix" style="display: inline-block;"><img src="https://img.shields.io/badge/youtube-logo?style=for-the-badge&logo=youtube&logoColor=white&color=%23cc0000" alt="youtube" /></a></p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=Jafrin-Alam-Prima&show_icons=true&locale=en" alt="Jafrin-Alam-Prima" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Jafrin-Alam-Prima&" alt="Jafrin-Alam-Prima" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=Jafrin-Alam-Prima&show_icons=true&locale=en&layout=compact" alt="Jafrin-Alam-Prima" /></p>
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Jafrin-Alam-Prima" alt="Jafrin-Alam-Prima" /></a></p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jafrin--alam--prima-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafrin-alam-prima/)
+[![YouTube](https://img.shields.io/badge/YouTube-Jafrin_Alam_Prima-CC0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@JafrinAlamPrima-rt9ix)
+
+<br clear="right" />
+
+## 💼 Experience
+
+| Role | Organisation | What I do | Period |
+| --- | --- | --- | --- |
+| **Sr. Executive (AI Analyst)** | Anwar Group of Industries · Growth Analytics | Forward-deployed AI: build and ship AI, data and automation tools together with business teams | Oct 2026 – now |
+| **Junior Data Analyst** | Save the Children International · Data Science Team | Power BI dashboards, Microsoft Fabric semantic models, data migration | Sep – Oct 2026 |
+| **Trainee Data Analyst** | Save the Children International · Data Science Team | Global fleet and asset dashboards, legacy data migration, DAX, SQL; features for *Scriber AI*, a proposal assistant (Python, FastAPI, LangChain) | Jan – Aug 2026 |
+| **AI Trainer (Coders)** | Outlier · remote | Reviewed and refined code used to train AI models | Nov 2024 – Nov 2025 |
+
+## 🔬 Research interests
+
+- **AI for social good**: health (VeinX), education and accessibility (*Hear the Unheard*, PlayML), and humanitarian data (Save the Children).
+- **Forward-deployed AI**: what it takes to make AI work inside real organisations, including messy data, real workflows, trust, adoption and measuring impact (I hold a MEAL certificate from BRAC JPGSPH).
+- **Agentic AI and LLM systems**: multi-agent research tools (ResearchAI) and retrieval-based assistants (Libra AI, Scriber AI).
+
+## 🎓 Education
+
+**B.Sc. in Software Engineering, major in Data Science**, Daffodil International University · 2022 – 2025 · CGPA **3.79 / 4.00**
+
+## 🏆 Achievements
+
+- 🌍 **Global Nominee**, NASA International Space Apps Challenge 2025: one of the global nominees from 11,500+ projects worldwide (*Voxel Habitant*, team Space Kitty)
+- 🥉 **2nd Runner-Up**, NASA Space Apps Challenge 2025, Dhaka
+- 🚀 **Grand Finale team**, Gigalogy Technopreneurship Batch 2, 2026 (*CampaignFlow*, an AI marketing platform that turns sales data into personalised campaigns)
+- 🩸 **HealthTech Finalist**, Infinity AI BuildFest 2026 (*VeinX*, AI-powered blood donation platform)
+- 🥈 **1st Runner-Up**, DIU Agentic AI Excellence Award 2025 (*Libra AI*, an agentic AI librarian)
+- 🏆 **Champion**, Idea Poster Presentation, 4th National Data Science Summit 2024 (*Hear the Unheard*, AI for deaf and mute learners)
+
+<details>
+<summary><b>More awards</b></summary>
+
+- **Finalist**, Programming Hero National Hackathon 2024 (team lead)
+- **Galactic Problem Solver**, NASA Space Apps Challenge 2024 (*Web of Earth*, led a team of six)
+- **1st Runner-Up**, Intra-University Contest on Crack Dataset 2024, DIU NLP & ML Research Lab
+- **1st Runner-Up** of 300+ teams, Programmers Proving Ground 2023, DIU Girls' Computer Programming Club
+- **2nd Runner-Up**, DIU Robotics Lab Project Exhibition 2023
+- **Participant**, National Girls' Programming Contest (NGPC) 2022
+- PlayML featured in the first issue of *SWEOrbit*, the DIU Software Engineering Club e-magazine
+
+</details>
+
+## 🛠️ Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**VeinX**](https://github.com/Jafrin-Alam-Prima/Veinx) · [live](https://veinx.vercel.app) | AI-powered emergency blood donation platform with smart donor matching and real-time coordination | Next.js, React, TypeScript |
+| [**PlayML**](https://github.com/Jafrin-Alam-Prima/PlayML) · [live](https://play-ml-chi.vercel.app) | Learn machine learning by playing with it: interactive experiments, draw-your-own datasets, model battles | JavaScript, Canvas, D3 |
+| [**ResearchAI**](https://github.com/Jafrin-Alam-Prima/AI-Research-Assistant-) | Multi-agent research assistant: finds papers (arXiv, Semantic Scholar, PubMed), spots research gaps, suggests experiments | Python, Streamlit, ChromaDB, Hugging Face |
+| [**Shift Analytics Dashboard**](https://github.com/Jafrin-Alam-Prima/shift-analytics-dashboard) · [live](https://shift-analytics-dashboard.vercel.app) | Turns messy factory shift logs into efficiency scores, breakdown streaks and plain-language insights | React, Django, pandas |
+| [**InsightVault**](https://github.com/Jafrin-Alam-Prima/-InsightVault-SQL-Data-Warehouse-Project) | SQL data warehouse with a bronze / silver / gold medallion architecture and star schema | SQL Server, T-SQL |
+| [**Supply Chain Intelligence**](https://github.com/Jafrin-Alam-Prima/-Supply-Chain-Intelligence-System-in-Power-BI) | Power BI dashboard for inventory, fulfilment, logistics and vendor performance | Power BI, DAX, star schema |
+
+## 🧰 Tools I work with
+
+- **Languages:** Python, SQL, TypeScript, JavaScript
+- **AI and ML:** LangChain, Hugging Face, scikit-learn, NLP, AI agents, retrieval (RAG)
+- **Data and BI:** Power BI, Microsoft Fabric, DAX, SQL Server, PostgreSQL, pandas
+- **Apps:** FastAPI, Django, Streamlit, React, Next.js, Express
+
+## 🎤 Talks and community
+
+- Co-facilitated **Outcome Monitoring** in a Monitoring & Evaluation training for business analysts and team leads, TechHub, Save the Children (Aug 2026)
+- Seminar on **hackathons**: my journey, mistakes and lessons, for BUP Robotics Club (2026)
+- **Vice President**, DIU Data Science Club (Nov 2025 – now)
+- **Co-Convener**, BASIS Students' Forum, DIU chapter (Nov 2024 – Dec 2025)
+- **World Friends Korea IT Volunteer Program 2025**, KOICA
+
+## 📜 Selected certifications
+
+- Monitoring, Evaluation and Learning (MEAL), BRAC James P Grant School of Public Health (2026)
+- Agent Fundamentals, Google Cloud Skills Boost (2026)
+- AI Champion for Nonprofits, Microsoft (2026)
+- 5-Day AI Agents Intensive Course with Google, Kaggle (2025)
+- AWS Academy: Machine Learning for NLP and Machine Learning Foundations (2025)
+- Supervised Machine Learning: Regression and Classification, DeepLearning.AI (2024)
+
+## 📈 GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Jafrin-Alam-Prima&theme=github-dark-blue&hide_border=true" />
+  <img alt="Jafrin's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Jafrin-Alam-Prima&hide_border=true" />
+</picture>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jafrin-Alam-Prima/Jafrin-Alam-Prima/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jafrin-Alam-Prima/Jafrin-Alam-Prima/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Jafrin-Alam-Prima/Jafrin-Alam-Prima/output/github-snake.svg" />
+  <img alt="Snake eating Jafrin's GitHub contribution graph" src="https://raw.githubusercontent.com/Jafrin-Alam-Prima/Jafrin-Alam-Prima/output/github-snake.svg" />
 </picture>
