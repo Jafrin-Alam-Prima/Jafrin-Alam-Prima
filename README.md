@@ -196,12 +196,7 @@ Applied AI, agentic systems, data science, LLMs and technology-driven social imp
 <h2><img src="assets/icons/stats.png" width="30" height="30" alt="" align="top" />&nbsp; GitHub Activity</h2>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jafrin-Alam-Prima&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jafrin-Alam-Prima&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jafrin-Alam-Prima&theme=default" alt="Jafrin's GitHub profile details and contribution activity graph" width="100%" /></picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jafrin-Alam-Prima&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jafrin-Alam-Prima&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jafrin-Alam-Prima&theme=default" alt="Jafrin's top languages by repository" width="49%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jafrin-Alam-Prima&theme=github_dark" /><source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jafrin-Alam-Prima&theme=default" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jafrin-Alam-Prima&theme=default" alt="Jafrin's top languages by commit" width="49%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Jafrin-Alam-Prima&theme=github-dark-blue&hide_border=true&disable_animations=true" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Jafrin-Alam-Prima&hide_border=true&disable_animations=true" /><img src="https://streak-stats.demolab.com/?user=Jafrin-Alam-Prima&hide_border=true&disable_animations=true" alt="Jafrin's GitHub contribution count and streak" /></picture>
 </p>
 
 <p align="center">
