@@ -1,6 +1,6 @@
 # Hi, I'm Jafrin Alam Prima 👋
 
-### AI Analyst | Applied AI | Forward-Deployed Engineering | AI for Social Good
+### AI Analyst | Forward-Deployed Engineering | AI for Social Good
 
 I'm a **Senior Executive (AI Analyst) at Anwar Group of Industries**, working at the intersection of business, data and artificial intelligence. I collaborate with business teams to understand real-world problems and translate them into practical software, AI-powered tools, intelligent agents and automation solutions.
 
