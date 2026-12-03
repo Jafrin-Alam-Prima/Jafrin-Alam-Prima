@@ -2,13 +2,17 @@
 
 # Hi, I'm Jafrin Alam Prima 👋
 
-**AI Analyst · Forward-deployed AI · AI for social good**
+**Senior AI Analyst · AI agents & automation · Technology for social good**
 
-I'm an **AI Analyst at Anwar Group of Industries**, where I work as a **forward-deployed AI engineer**: I sit with business teams, learn how their work actually runs, and turn it into AI, data and automation tools they use in their daily work. Before that I was on the **Data Science Team at Save the Children International**, building dashboards, data models and an AI assistant for humanitarian programmes.
+I'm a **Senior AI Analyst** with a background in Software Engineering and Data Science, passionate about turning data and AI into practical solutions that create meaningful impact for people and organisations.
 
-I care most about **AI for social good**: technology that helps patients find blood, helps children learn, and helps NGOs decide with better data.
+Currently, at **Anwar Group**, I develop software solutions and AI agents to streamline business workflows and improve operational efficiency. Previously, at **Save the Children International – Global IT TechHub Bangladesh**, I worked on data analytics, dashboards and reporting, translating data into actionable insights for organisational decision-making.
 
-🎓 Next: a **Master's / PhD in AI and Data Science**. I'm open to research collaborations and to supervisors working on applied AI for social impact.
+My journey began with competitive programming and evolved into data analytics, applied AI and intelligent automation. Along the way, I've contributed to award-recognised projects, been part of a **NASA International Space Apps Challenge Global Nominee team**, and helped lead student technology communities.
+
+My interests lie at the intersection of **Artificial Intelligence, Data Science, Automation and Technology for Social Good**, with a growing focus on research.
+
+🎓 Next: a **Master's / PhD in AI and Data Science**. Always open to connecting, collaborating and learning with people passionate about AI, data and technology for social impact.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jafrin--alam--prima-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafrin-alam-prima/)
 [![YouTube](https://img.shields.io/badge/YouTube-Jafrin_Alam_Prima-CC0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@JafrinAlamPrima-rt9ix)
@@ -19,9 +23,9 @@ I care most about **AI for social good**: technology that helps patients find bl
 
 | Role | Organisation | What I do | Period |
 | --- | --- | --- | --- |
-| **Sr. Executive (AI Analyst)** | Anwar Group of Industries · Growth Analytics | Forward-deployed AI: build and ship AI, data and automation tools together with business teams | Oct 2026 – now |
-| **Junior Data Analyst** | Save the Children International · Data Science Team | Power BI dashboards, Microsoft Fabric semantic models, data migration | Sep – Oct 2026 |
-| **Trainee Data Analyst** | Save the Children International · Data Science Team | Global fleet and asset dashboards, legacy data migration, DAX, SQL; features for *Scriber AI*, a proposal assistant (Python, FastAPI, LangChain) | Jan – Aug 2026 |
+| **Senior AI Analyst** | Anwar Group of Industries · Growth Analytics | Software solutions and AI agents that streamline business workflows, built side by side with the teams who use them | Oct 2026 – now |
+| **Junior Data Analyst** | Save the Children International · Global IT TechHub Bangladesh | Power BI dashboards, Microsoft Fabric semantic models, data migration | Sep – Oct 2026 |
+| **Trainee Data Analyst** | Save the Children International · Global IT TechHub Bangladesh | Global fleet and asset dashboards, legacy data migration, DAX, SQL; features for *Scriber AI*, a proposal assistant (Python, FastAPI, LangChain) | Jan – Aug 2026 |
 | **AI Trainer (Coders)** | Outlier · remote | Reviewed and refined code used to train AI models | Nov 2024 – Nov 2025 |
 
 ## 🔬 Research interests
