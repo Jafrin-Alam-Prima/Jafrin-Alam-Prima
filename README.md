@@ -1,101 +1,111 @@
-<img align="right" width="300" src="assets/illustration.jpg" alt="Illustration of Jafrin writing notes next to a laptop" />
-
 # Hi, I'm Jafrin Alam Prima 👋
 
-**Senior AI Analyst · AI agents & automation · Technology for social good**
+### AI Analyst | Applied AI | Forward-Deployed Engineering | AI for Social Good
 
-I'm a **Senior AI Analyst** with a background in Software Engineering and Data Science, passionate about turning data and AI into practical solutions that create meaningful impact for people and organisations.
+I'm a **Senior Executive (AI Analyst) at Anwar Group of Industries**, working at the intersection of business, data and artificial intelligence. I collaborate with business teams to understand real-world problems and translate them into practical software, AI-powered tools, intelligent agents and automation solutions.
 
-Currently, at **Anwar Group**, I develop software solutions and AI agents to streamline business workflows and improve operational efficiency. Previously, at **Save the Children International – Global IT TechHub Bangladesh**, I worked on data analytics, dashboards and reporting, translating data into actionable insights for organisational decision-making.
+Previously, I worked with the **Data Science Team at Save the Children International – Global IT TechHub Bangladesh**, contributing to data analytics, business intelligence, Microsoft Fabric and AI-powered solutions for organisational workflows.
 
-My journey began with competitive programming and evolved into data analytics, applied AI and intelligent automation. Along the way, I've contributed to award-recognised projects, been part of a **NASA International Space Apps Challenge Global Nominee team**, and helped lead student technology communities.
+My journey started with competitive programming and grew into a passion for **Applied AI, Data Science, Agentic Systems and Software Engineering**. I enjoy working on problems where technology meets real-world needs, particularly in humanitarian development, healthcare, education and organisational transformation.
 
-My interests lie at the intersection of **Artificial Intelligence, Data Science, Automation and Technology for Social Good**, with a growing focus on research.
+I'm particularly interested in:
+- Building AI agents and intelligent software systems.
+- Forward-deployed AI and solving problems within real business environments.
+- Applied machine learning, LLMs and retrieval-augmented generation.
+- AI for social good and technology-driven development.
 
-🎓 Next: a **Master's / PhD in AI and Data Science**. Always open to connecting, collaborating and learning with people passionate about AI, data and technology for social impact.
+🎓 **Looking Ahead:** Preparing for Master's and PhD opportunities in Artificial Intelligence, Data Science and related fields. Open to research collaborations, academic opportunities and conversations with people building impactful AI systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jafrin--alam--prima-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafrin-alam-prima/)
-[![YouTube](https://img.shields.io/badge/YouTube-Jafrin_Alam_Prima-CC0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@JafrinAlamPrima-rt9ix)
+---
 
-<br clear="right" />
+## 🔗 Connect with me
 
-## 💼 Experience
+[LinkedIn](https://www.linkedin.com/in/jafrin-alam-prima/) · [YouTube](https://www.youtube.com/@JafrinAlamPrima-rt9ix)
 
-| Role | Organisation | What I do | Period |
-| --- | --- | --- | --- |
-| **Senior AI Analyst** | Anwar Group of Industries · Growth Analytics | Software solutions and AI agents that streamline business workflows, built side by side with the teams who use them | Oct 2026 – now |
-| **Junior Data Analyst** | Save the Children International · Global IT TechHub Bangladesh | Power BI dashboards, Microsoft Fabric semantic models, data migration | Sep – Oct 2026 |
-| **Trainee Data Analyst** | Save the Children International · Global IT TechHub Bangladesh | Global fleet and asset dashboards, legacy data migration, DAX, SQL; features for *Scriber AI*, a proposal assistant (Python, FastAPI, LangChain) | Jan – Aug 2026 |
-| **AI Trainer (Coders)** | Outlier · remote | Reviewed and refined code used to train AI models | Nov 2024 – Nov 2025 |
+## 💼 Professional Experience
 
-## 🔬 Research interests
+| Role | Organisation | Focus |
+|---|---|---|
+| **Sr. Executive (AI Analyst)** | Anwar Group of Industries · Growth Analytics | Applied AI, AI agents, business automation and software development |
+| **Junior Data Analyst** | Save the Children International · Data Science Team | Power BI, Microsoft Fabric, semantic models and data migration |
+| **Trainee Data Analyst** | Save the Children International · Data Science Team | Analytics, dashboards, SQL, DAX and Scriber AI |
+| **AI Trainer (Coders)** | Outlier · Remote | Code evaluation and AI model training |
 
-- **AI for social good**: health (VeinX), education and accessibility (*Hear the Unheard*, PlayML), and humanitarian data (Save the Children).
-- **Forward-deployed AI**: what it takes to make AI work inside real organisations, including messy data, real workflows, trust, adoption and measuring impact (I hold a MEAL certificate from BRAC JPGSPH).
-- **Agentic AI and LLM systems**: multi-agent research tools (ResearchAI) and retrieval-based assistants (Libra AI, Scriber AI).
+## 🔬 Research & Technical Interests
+
+- **Applied AI & Forward-Deployed Engineering:** Building and deploying AI solutions that address real organisational challenges, from understanding business workflows to implementation and adoption.
+- **Agentic AI & LLM Systems:** Multi-agent architectures, AI assistants, tool use, RAG and intelligent automation.
+- **AI for Social Good:** Applying AI to healthcare, education, accessibility and humanitarian development.
+- **Data Science & Decision Intelligence:** Data engineering, analytics, business intelligence and data-driven decision-making.
+- **Human-Centred AI:** Building practical, responsible and accessible AI systems that create measurable impact.
 
 ## 🎓 Education
 
-**B.Sc. in Software Engineering, major in Data Science**, Daffodil International University · 2022 – 2025 · CGPA **3.79 / 4.00**
+**B.Sc. in Software Engineering (Major in Data Science)**  
+Daffodil International University  
+2022 – 2025 | CGPA: **3.79 / 4.00**
 
-## 🏆 Achievements
+## 🏆 Awards & Recognition
 
-- 🌍 **Global Nominee**, NASA International Space Apps Challenge 2025: one of the global nominees from 11,500+ projects worldwide (*Voxel Habitant*, team Space Kitty)
-- 🥉 **2nd Runner-Up**, NASA Space Apps Challenge 2025, Dhaka
-- 🚀 **Grand Finale team**, Gigalogy Technopreneurship Batch 2, 2026 (*CampaignFlow*, an AI marketing platform that turns sales data into personalised campaigns)
-- 🩸 **HealthTech Finalist**, Infinity AI BuildFest 2026 (*VeinX*, AI-powered blood donation platform)
-- 🥈 **1st Runner-Up**, DIU Agentic AI Excellence Award 2025 (*Libra AI*, an agentic AI librarian)
-- 🏆 **Champion**, Idea Poster Presentation, 4th National Data Science Summit 2024 (*Hear the Unheard*, AI for deaf and mute learners)
+- 🌍 **Global Nominee**, NASA International Space Apps Challenge 2025 — Team Space Kitty (*Voxel Habitant*).
+- 🥉 **2nd Runner-Up**, NASA Space Apps Challenge 2025, Dhaka.
+- 🚀 **Grand Finale Team**, Gigalogy Technopreneurship Batch 2, 2026 (*CampaignFlow*).
+- 🩸 **HealthTech Finalist**, Infinity AI BuildFest 2026 (*VeinX*).
+- 🥈 **1st Runner-Up**, DIU Agentic AI Excellence Award 2025 (*Libra AI*).
+- 🏆 **Champion**, Idea Poster Presentation, 4th National Data Science Summit 2024 (*Hear the Unheard*).
 
-<details>
-<summary><b>More awards</b></summary>
+**Additional Recognition**
+- Finalist, Programming Hero National Hackathon 2024 (Team Lead).
+- Galactic Problem Solver, NASA Space Apps Challenge 2024 (*Web of Earth*).
+- 1st Runner-Up, Intra-University Contest on Crack Dataset 2024, DIU NLP & ML Research Lab.
+- 1st Runner-Up among 300+ teams, Programmers Proving Ground 2023.
+- 2nd Runner-Up, DIU Robotics Lab Project Exhibition 2023.
+- Participant, National Girls' Programming Contest 2022.
+- *PlayML* featured in SWEOrbit, DIU Software Engineering Club's e-magazine.
 
-- **Finalist**, Programming Hero National Hackathon 2024 (team lead)
-- **Galactic Problem Solver**, NASA Space Apps Challenge 2024 (*Web of Earth*, led a team of six)
-- **1st Runner-Up**, Intra-University Contest on Crack Dataset 2024, DIU NLP & ML Research Lab
-- **1st Runner-Up** of 300+ teams, Programmers Proving Ground 2023, DIU Girls' Computer Programming Club
-- **2nd Runner-Up**, DIU Robotics Lab Project Exhibition 2023
-- **Participant**, National Girls' Programming Contest (NGPC) 2022
-- PlayML featured in the first issue of *SWEOrbit*, the DIU Software Engineering Club e-magazine
+## 🚀 Featured Projects
 
-</details>
+| Project | Description | Technologies |
+|---|---|---|
+| [**VeinX**](https://github.com/Jafrin-Alam-Prima/Veinx) · [Live](https://veinx.vercel.app/) | AI-powered emergency blood donation platform with intelligent donor matching and real-time coordination. | Next.js, React, TypeScript |
+| [**PlayML**](https://github.com/Jafrin-Alam-Prima/PlayML) · [Live](https://play-ml-chi.vercel.app/) | Interactive platform for learning machine learning through experiments, datasets and model comparisons. | JavaScript, Canvas, D3 |
+| [**ResearchAI**](https://github.com/Jafrin-Alam-Prima/AI-Research-Assistant-) | Multi-agent research assistant for discovering academic papers, identifying research gaps and suggesting experiments. | Python, Streamlit, ChromaDB, Hugging Face |
+| [**Shift Analytics Dashboard**](https://github.com/Jafrin-Alam-Prima/shift-analytics-dashboard) · [Live](https://shift-analytics-dashboard.vercel.app/) | Transforms factory shift logs into operational efficiency metrics and actionable insights. | React, Django, pandas |
+| [**InsightVault**](https://github.com/Jafrin-Alam-Prima/-InsightVault-SQL-Data-Warehouse-Project) | SQL data warehouse implementing a bronze, silver and gold medallion architecture with a star schema. | SQL Server, T-SQL |
+| [**Supply Chain Intelligence**](https://github.com/Jafrin-Alam-Prima/-Supply-Chain-Intelligence-System-in-Power-BI) | Business intelligence dashboard for inventory, fulfilment, logistics and vendor performance. | Power BI, DAX |
 
-## 🛠️ Featured projects
+## 🛠️ Technical Skills
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**VeinX**](https://github.com/Jafrin-Alam-Prima/Veinx) · [live](https://veinx.vercel.app) | AI-powered emergency blood donation platform with smart donor matching and real-time coordination | Next.js, React, TypeScript |
-| [**PlayML**](https://github.com/Jafrin-Alam-Prima/PlayML) · [live](https://play-ml-chi.vercel.app) | Learn machine learning by playing with it: interactive experiments, draw-your-own datasets, model battles | JavaScript, Canvas, D3 |
-| [**ResearchAI**](https://github.com/Jafrin-Alam-Prima/AI-Research-Assistant-) | Multi-agent research assistant: finds papers (arXiv, Semantic Scholar, PubMed), spots research gaps, suggests experiments | Python, Streamlit, ChromaDB, Hugging Face |
-| [**Shift Analytics Dashboard**](https://github.com/Jafrin-Alam-Prima/shift-analytics-dashboard) · [live](https://shift-analytics-dashboard.vercel.app) | Turns messy factory shift logs into efficiency scores, breakdown streaks and plain-language insights | React, Django, pandas |
-| [**InsightVault**](https://github.com/Jafrin-Alam-Prima/-InsightVault-SQL-Data-Warehouse-Project) | SQL data warehouse with a bronze / silver / gold medallion architecture and star schema | SQL Server, T-SQL |
-| [**Supply Chain Intelligence**](https://github.com/Jafrin-Alam-Prima/-Supply-Chain-Intelligence-System-in-Power-BI) | Power BI dashboard for inventory, fulfilment, logistics and vendor performance | Power BI, DAX, star schema |
+**Programming:** Python, SQL, JavaScript, TypeScript
 
-## 🧰 Tools I work with
+**AI & Machine Learning:** LangChain, Hugging Face, scikit-learn, NLP, LLMs, AI Agents, RAG
 
-- **Languages:** Python, SQL, TypeScript, JavaScript
-- **AI and ML:** LangChain, Hugging Face, scikit-learn, NLP, AI agents, retrieval (RAG)
-- **Data and BI:** Power BI, Microsoft Fabric, DAX, SQL Server, PostgreSQL, pandas
-- **Apps:** FastAPI, Django, Streamlit, React, Next.js, Express
+**Data & Analytics:** Power BI, Microsoft Fabric, DAX, SQL Server, PostgreSQL, pandas
 
-## 🎤 Talks and community
+**Backend & Application Development:** FastAPI, Django, Streamlit, React, Next.js, Express
 
-- Co-facilitated **Outcome Monitoring** in a Monitoring & Evaluation training for business analysts and team leads, TechHub, Save the Children (Aug 2026)
-- Seminar on **hackathons**: my journey, mistakes and lessons, for BUP Robotics Club (2026)
-- **Vice President**, DIU Data Science Club (Nov 2025 – now)
-- **Co-Convener**, BASIS Students' Forum, DIU chapter (Nov 2024 – Dec 2025)
-- **World Friends Korea IT Volunteer Program 2025**, KOICA
+**Engineering & Tools:** Git, GitHub, Docker
 
-## 📜 Selected certifications
+## 🎤 Leadership, Community & Knowledge Sharing
 
-- Monitoring, Evaluation and Learning (MEAL), BRAC James P Grant School of Public Health (2026)
-- Agent Fundamentals, Google Cloud Skills Boost (2026)
-- AI Champion for Nonprofits, Microsoft (2026)
-- 5-Day AI Agents Intensive Course with Google, Kaggle (2025)
-- AWS Academy: Machine Learning for NLP and Machine Learning Foundations (2025)
-- Supervised Machine Learning: Regression and Classification, DeepLearning.AI (2024)
+- **Vice President**, DIU Data Science Club (Nov 2025 – Present).
+- **Co-Convener**, BASIS Students' Forum, DIU Chapter (Nov 2024 – Dec 2025).
+- Co-facilitated an **Outcome Monitoring** session for business analysts and team leads at Save the Children TechHub (2026).
+- Speaker at BUP Robotics Club seminar on hackathons, experiences and lessons learned (2026).
+- **World Friends Korea IT Volunteer Program 2025**, KOICA.
 
-## 📈 GitHub activity
+## 📜 Selected Certifications
+
+- Monitoring, Evaluation and Learning (MEAL) — BRAC James P Grant School of Public Health (2026).
+- Agent Fundamentals — Google Cloud Skills Boost (2026).
+- AI Champion for Nonprofits — Microsoft (2026).
+- 5-Day AI Agents Intensive Course — Google & Kaggle (2025).
+- AWS Academy: Machine Learning for NLP and Machine Learning Foundations (2025).
+- Supervised Machine Learning: Regression and Classification — DeepLearning.AI (2024).
+
+---
+
+## 📈 GitHub Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Jafrin-Alam-Prima&theme=github-dark-blue&hide_border=true" />
@@ -107,3 +117,7 @@ My interests lie at the intersection of **Artificial Intelligence, Data Science,
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jafrin-Alam-Prima/Jafrin-Alam-Prima/output/github-snake.svg" />
   <img alt="Snake eating Jafrin's GitHub contribution graph" src="https://raw.githubusercontent.com/Jafrin-Alam-Prima/Jafrin-Alam-Prima/output/github-snake.svg" />
 </picture>
+
+---
+
+*Building intelligent systems. Exploring research. Applying technology for meaningful impact.*
