@@ -4,14 +4,14 @@
 
 # Hi 👋, I'm Jafrin Alam Prima
 
-👩‍💻 Senior Executive (AI Analyst) @ **Anwar Group of Industries**: building AI agents and workflow automation<br>
-📊 Previously Junior Data Analyst @ **Save the Children International**, Data Science Team<br>
-🎓 B.Sc. in Software Engineering (Major in Data Science), Daffodil International University
+👩‍💻 **Now:** Anwar Group, Forward-Deployed Engineering: developing software solutions and AI agents that streamline business workflows<br>
+📊 **Before:** Save the Children International – Global IT TechHub Bangladesh, data analytics, dashboards and reporting<br>
+🎓 **Education:** B.Sc. in Software Engineering (Major in Data Science), Daffodil International University
 
 I'm passionate about applying AI, data analytics and machine learning to build intelligent, impactful and socially responsible solutions. My journey started with competitive programming, strengthened my analytical thinking, and grew into building AI systems and data-driven applications.
 
-🔬 **Interested in:** AI agents and LLM systems · AI for social good · data science for better decisions<br>
-🌱 **Looking ahead:** Master's and PhD opportunities in AI and Data Science, and research collaboration
+🔬 **Interested in:** Artificial Intelligence · Data Science · Automation · Forward-Deployed Engineering · Technology for Social Good<br>
+🌱 **Looking ahead:** research, and Master's and PhD opportunities in AI and Data Science
 
 ## 🏆 Highlights
 
