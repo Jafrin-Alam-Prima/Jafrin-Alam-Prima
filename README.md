@@ -4,20 +4,19 @@
 
 # Hi 👋, I'm Jafrin Alam Prima
 
-👩‍💻 **Now:** Anwar Group, Forward-Deployed Engineering: developing software solutions and AI agents that streamline business workflows<br>
-📊 **Before:** Save the Children International – Global IT TechHub Bangladesh, data analytics, dashboards and reporting<br>
-🎓 **Education:** B.Sc. in Software Engineering (Major in Data Science), Daffodil International University
+I'm a Senior AI Analyst with a background in Software Engineering and Data Science, passionate about turning data and AI into practical solutions that create meaningful impact for people and organisations. My journey began with competitive programming and evolved into data analytics, applied AI and intelligent automation.
 
-I'm passionate about applying AI, data analytics and machine learning to build intelligent, impactful and socially responsible solutions. My journey started with competitive programming, strengthened my analytical thinking, and grew into building AI systems and data-driven applications.
-
-🔬 **Interested in:** Artificial Intelligence · Data Science · Automation · Forward-Deployed Engineering · Technology for Social Good<br>
-🌱 **Looking ahead:** research, and Master's and PhD opportunities in AI and Data Science
+- **Now:** Anwar Group, Forward-Deployed Engineering: developing software solutions and AI agents that streamline business workflows
+- **Before:** Save the Children International – Global IT TechHub Bangladesh, data analytics, dashboards and reporting
+- **Education:** B.Sc. in Software Engineering (Major in Data Science), Daffodil International University
+- **Interested in:** Artificial Intelligence · Data Science · Automation · Forward-Deployed Engineering · Technology for Social Good
+- **Looking ahead:** research, and Master's and PhD opportunities in AI and Data Science
 
 ## 🏆 Highlights
 
 - 🌍 **Global Nominee**, NASA International Space Apps Challenge 2025
-- 🥈 **1st Runner-Up**, DIU Agentic AI Excellence Award 2025 (*Libra AI*)
-- 🏆 **Champion**, Idea Poster Presentation, 4th National Data Science Summit 2024
+- 🏆 **10+ hackathon and competition awards**, including Champion at the National Data Science Summit 2024 and 1st Runner-Up at the DIU Agentic AI Excellence Award 2025
+- 💻 **Competitive programmer**, 1st Runner-Up among 300+ teams at Programmers Proving Ground 2023
 - 🤝 **Vice President**, DIU Data Science Club
 
 ## 🚀 Languages and Tools I Use
