@@ -46,7 +46,7 @@ I'm a Senior AI Analyst with a background in Software Engineering and Data Scien
 <p>
   <a href="https://www.linkedin.com/in/jafrin-alam-prima/"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@JafrinAlamPrima-rt9ix"><img src="https://img.shields.io/badge/youtube-logo?style=for-the-badge&logo=youtube&logoColor=white&color=%23cc0000" alt="YouTube" /></a>
-  <a href="https://prima-data-universe-portfolio.vercel.app/"><img src="https://img.shields.io/badge/portfolio-logo?style=for-the-badge&logo=vercel&logoColor=white&color=%237c3aed" alt="Portfolio" /></a>
+  <a href="https://japrima.com/"><img src="https://img.shields.io/badge/portfolio-logo?style=for-the-badge&logo=vercel&logoColor=white&color=%237c3aed" alt="Portfolio" /></a>
 </p>
 
 <picture>
