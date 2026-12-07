@@ -4,7 +4,7 @@
 
 # Hi 👋, I'm Jafrin Alam Prima
 
-👩‍💻 Senior AI Analyst @ **Anwar Group**: Forward-Deployed Engineering, developing software solutions and AI agents that streamline business workflows<br>
+👩‍💻 Senior Executive (AI Analyst) @ **Anwar Group of Industries**: Forward-Deployed Engineering, developing software solutions and AI agents that streamline business workflows<br>
 📊 Previously Junior Data Analyst @ **Save the Children International – Global IT TechHub Bangladesh**: data analytics, dashboards and reporting<br>
 🎓 B.Sc. in Software Engineering (Major in Data Science), Daffodil International University
 
